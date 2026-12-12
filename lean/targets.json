@@ -24,6 +24,30 @@
           "value": "本题对应原文陈述《循环群中射影立方体自由集合的显式密度差》，给出可独立核验的 Lean 命题。"
         }
       },
+      "review": {
+        "boundary_cases": "The empty finite set obeys the hypotheses and supplies the zero-cardinality boundary.",
+        "correspondence": {
+          "conclusion": "The closed proposition states the full claimed bound or statement for all the source parameters.",
+          "correspondence": "Natural-number inequalities use cross multiplication of the source rational bounds by positive denominators.",
+          "definitions": "A projective cube consists of all nonempty sums of three generators. The generators may repeat.",
+          "hypotheses": "The quantified restrictions on the input agree with the arithmetic setting in the fixed edition.",
+          "reviewer": "site-review-YUT9uzeDNsnuwhop5wwoWlgCJqle2a4fMIBuUN9KI4I",
+          "scope": "The last step of the proof supplies an explicit uniform value for the density improvement.",
+          "source_statement": "The point quotation is from Section 3, page 6, explicit constant for Theorem 1 of the cited edition."
+        },
+        "dependencies": "The frozen statement uses the finite set, number theoretic and ordered field definitions from Mathlib.",
+        "domains": "The Lean declaration binds the same finite sets and their natural-number sizes as the source.",
+        "evidence": {
+          "audit_sha256": "cc9d6b517971fa78103f461e024fc8fa1017c4e52c7cab8f527576908093298b",
+          "owner_pull_request": 1,
+          "proposal_sha256": "8a753def0f68b6809816fb5ef2a6232dab7f6adff5da4d037598fdb4cd935ae0"
+        },
+        "nonvacuity": "The empty set avoids all cubes. In a nontrivial group, a set with a single element of order at least four also avoids the full projective cube.",
+        "preparer": "site-publication-d978323e9cc7103753561d7338aa31d98ec56498",
+        "reviewer": "site-review-YUT9uzeDNsnuwhop5wwoWlgCJqle2a4fMIBuUN9KI4I",
+        "source_sha256": "af2f1aa24da6c0af629a9ac81d661fdb1987385b813baa4ed12a7a49cb813f71",
+        "target_digest": "9d6c0ed625ba7f8fb54e0d554f634b272ed48f1cf2f0962e387289477452911f"
+      },
       "source": {
         "authors": [
           "Žarko Ranđelović"
@@ -34,7 +58,7 @@
         "revision": "d978323e9cc7103753561d7338aa31d98ec56498",
         "sha256": "af2f1aa24da6c0af629a9ac81d661fdb1987385b813baa4ed12a7a49cb813f71"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "9d6c0ed625ba7f8fb54e0d554f634b272ed48f1cf2f0962e387289477452911f"
     }
   }
