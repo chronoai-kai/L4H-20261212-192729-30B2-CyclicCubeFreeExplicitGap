@@ -1,0 +1,75 @@
+{
+  "clauses": [
+    {
+      "excerpt": "\\varepsilon=1/2257",
+      "id": "source-claim",
+      "lean_fragment": "∀ (m : ℕ) [NeZero m], ¬ 3 ∣ m → ∀ A : Finset (ZMod m), ProjectiveCubeFree A →\n      (A.card : ℝ) ≤ (2/3 - 1/2257) * m",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-d978323e9cc7103753561d7338aa31d98ec56498",
+  "reading": {
+    "en": {
+      "contribution": "The last step of the proof supplies an explicit uniform value for the density improvement.",
+      "credit": "Žarko Ranđelović, Sets without projective cubes in cyclic groups, November 2026 arXiv edition, Section 3, page 6, explicit constant for Theorem 1.",
+      "motivation": "The last step of the proof supplies an explicit uniform value for the density improvement.",
+      "statement": "For every positive cyclic modulus $m$ not divisible by three, a projective three-cube-free set has size at most $(2/3-1/2257)m$.",
+      "title": "An explicit density gap for projective cube-free sets in cyclic groups"
+    },
+    "zh": {
+      "contribution": "将该出处的完整命题写成闭合的 Lean 命题。",
+      "credit": "Žarko Ranđelović，《循环群中不含射影立方体的集合》，二零二六年十一月预印本第一版。Section 3, page 6, explicit constant for Theorem 1。",
+      "motivation": "对《循环群中射影立方体自由集合的显式密度差》作独立核验。",
+      "statement": "对每个不被三整除的正模数 $m$，循环群中不含三维射影立方体的集合大小至多为 $(2/3-1/2257)m$。",
+      "title": "循环群中射影立方体自由集合的显式密度差"
+    }
+  },
+  "repository": "lean4human/L4H-20261212-192729-30B2-CyclicCubeFreeExplicitGap",
+  "review_scope": {
+    "boundary_cases": "The empty finite set obeys the hypotheses and supplies the zero-cardinality boundary.",
+    "correspondence": {
+      "conclusion": "The closed proposition states the full claimed bound or statement for all the source parameters.",
+      "correspondence": "Natural-number inequalities use cross multiplication of the source rational bounds by positive denominators.",
+      "definitions": "A projective cube consists of all nonempty sums of three generators. The generators may repeat.",
+      "hypotheses": "The quantified restrictions on the input agree with the arithmetic setting in the fixed edition.",
+      "reviewer": "site-review-YUT9uzeDNsnuwhop5wwoWlgCJqle2a4fMIBuUN9KI4I",
+      "scope": "The last step of the proof supplies an explicit uniform value for the density improvement.",
+      "source_statement": "The point quotation is from Section 3, page 6, explicit constant for Theorem 1 of the cited edition."
+    },
+    "dependencies": "The frozen statement uses the finite set, number theoretic and ordered field definitions from Mathlib.",
+    "domains": "The Lean declaration binds the same finite sets and their natural-number sizes as the source.",
+    "nonvacuity": "The empty set avoids all cubes. In a nontrivial group, a set with a single element of order at least four also avoids the full projective cube.",
+    "preparer": "site-publication-d978323e9cc7103753561d7338aa31d98ec56498",
+    "reviewer": "site-review-YUT9uzeDNsnuwhop5wwoWlgCJqle2a4fMIBuUN9KI4I",
+    "source_sha256": "af2f1aa24da6c0af629a9ac81d661fdb1987385b813baa4ed12a7a49cb813f71",
+    "target_digest": "9d6c0ed625ba7f8fb54e0d554f634b272ed48f1cf2f0962e387289477452911f"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Žarko Ranđelović"
+    ],
+    "locator": "Section 3, page 6, explicit constant for Theorem 1",
+    "path": "README.md",
+    "prior_credit": "Žarko Ranđelović states and proves this result in the cited edition at Section 3, page 6, explicit constant for Theorem 1. Sisyphus-usiy supplies a complete later argument in Section 1.3, Theorem A and Section 6.",
+    "revision": "d978323e9cc7103753561d7338aa31d98ec56498",
+    "sha256": "af2f1aa24da6c0af629a9ac81d661fdb1987385b813baa4ed12a7a49cb813f71"
+  },
+  "source_digest": "af2f1aa24da6c0af629a9ac81d661fdb1987385b813baa4ed12a7a49cb813f71",
+  "sources": {
+    "README.md": {
+      "sha256": "af2f1aa24da6c0af629a9ac81d661fdb1987385b813baa4ed12a7a49cb813f71"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef ProjectiveCubeFree {G : Type} [AddCommMonoid G] (A : Finset G) : Prop :=\n  ¬ ∃ x y z : G, x ∈ A ∧ y ∈ A ∧ z ∈ A ∧ x + y ∈ A ∧ x + z ∈ A ∧\n    y + z ∈ A ∧ x + y + z ∈ A\n\ndef wishpool_target_prop : Prop :=\n  ∀ (m : ℕ) [NeZero m], ¬ 3 ∣ m → ∀ A : Finset (ZMod m), ProjectiveCubeFree A →\n      (A.card : ℝ) ≤ (2/3 - 1/2257) * m\n",
+    "state": "preparing",
+    "target_digest": "9d6c0ed625ba7f8fb54e0d554f634b272ed48f1cf2f0962e387289477452911f"
+  },
+  "target_id": "proposition"
+}

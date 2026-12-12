@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "A modulus of one is permitted. Its only residue forms a cube with itself, so the only allowed set is empty.",
+      "clause": "source-claim",
+      "conclusion": "The final paragraph gives one over 2257 as the explicit gap from two thirds. The finite multiplier sum is 47 and the inequality for the auxiliary parameter is strict because 2257 exceeds 16 times 141.",
+      "definitions": "Cubes are the seven group sums of the three generator positions, with repetitions allowed. The finite-set count is taken within the actual residue group.",
+      "dependencies": "Mathlib supplies finite sets, positive-modulus residue groups, natural divisibility and real arithmetic.",
+      "hypotheses": "The positive modulus condition is encoded by nonzeroness, and divisibility by three is excluded as in Theorem 1.",
+      "nonvacuity": "For modulus two, the singleton consisting of its nonzero residue is allowed, with density one half.",
+      "quantifiers": "The same explicit rational gap is used for every positive modulus and every cube-free finite subset of its residue group.",
+      "scope_and_credit": "The proof of Theorem 1 supplies the explicit constant on page six. It gives a stronger conclusion than the existential formulation in the theorem heading.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "8a753def0f68b6809816fb5ef2a6232dab7f6adff5da4d037598fdb4cd935ae0",
+  "repository": "lean4human/L4H-20261212-192729-30B2-CyclicCubeFreeExplicitGap",
+  "reviewer_operation": "site-review-YUT9uzeDNsnuwhop5wwoWlgCJqle2a4fMIBuUN9KI4I",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The same explicit rational gap is used for every positive modulus and every cube-free finite subset of its residue group. Cubes are the seven group sums of the three generator positions, with repetitions allowed. The finite-set count is taken within the actual residue group. The positive modulus condition is encoded by nonzeroness, and divisibility by three is excluded as in Theorem 1. The final paragraph gives one over 2257 as the explicit gap from two thirds. The finite multiplier sum is 47 and the inequality for the auxiliary parameter is strict because 2257 exceeds 16 times 141. A modulus of one is permitted. Its only residue forms a cube with itself, so the only allowed set is empty. For modulus two, the singleton consisting of its nonzero residue is allowed, with density one half. Mathlib supplies finite sets, positive-modulus residue groups, natural divisibility and real arithmetic. The proof of Theorem 1 supplies the explicit constant on page six. It gives a stronger conclusion than the existential formulation in the theorem heading.",
+  "source_digest": "af2f1aa24da6c0af629a9ac81d661fdb1987385b813baa4ed12a7a49cb813f71",
+  "target_id": "proposition"
+}
